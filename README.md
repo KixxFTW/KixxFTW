@@ -90,7 +90,6 @@ Explore it yourself here:
 
 ## 📬 Connect With Me
 
-- GitHub: [@KixxFTW](https://github.com/KixxFTW)  
 - Email: [jethrovaldez20@gmail.com](mailto:jethrovaldez20@gmail.com)  
 
 ---
