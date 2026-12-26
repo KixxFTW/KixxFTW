@@ -34,17 +34,26 @@
 
 ## 🧪 Projects & Highlights
 
-### 🛍️ UCU Merchandise Hub (HTML)  
-A university merchandise web platform developed for showcasing products with a user-friendly interface.
+### Web and Mobile Apps
+- **[Mushroom Dashboard](https://github.com/KixxFTW/mushroom-dashboard)** (TypeScript): Mobile-first mushroom image dashboard with 1,000 iNaturalist images across 24 genera, built with Next.js as a PWA and Android app
+- **[Cube Lab](https://github.com/KixxFTW/Cube-Lab)** (TypeScript): Offline-first Rubik’s Cube solver and trainer using Next.js and Capacitor
+- **[Bantay-Cam](https://github.com/KixxFTW/Bantay-Cam)** (TypeScript): Security web app
+- **[SafeTrack](https://github.com/KixxFTW/SafeTrack)** (TypeScript): React app built with Google AI Studio and Gemini
+- **[Weather App](https://github.com/KixxFTW/Weather-app)** (TypeScript): Weather application built with Google AI Studio and Gemini
+- **[Chatbot](https://github.com/KixxFTW/Chatbot)** (Python/Flask): Web-based chatbot with an HTML, CSS and JavaScript interface
 
-### 📚 Library System (C)  
-A console-based library management system designed for efficient book lending and return processes. Features modular design and robust file handling.
+### Web Design
+- **[UCU Merchandise Hub](https://github.com/KixxFTW/UCU-Merchandise-Hub)** (HTML): University merchandise web platform
+- **[Software Design: UCU Merchandise Hub](https://github.com/KixxFTW/Software-Design-UCU-MERCHANDISE-HUB)** (Python): Software design course version of the merchandise hub
+- **[Machine Monitoring Dashboard](https://github.com/KixxFTW/SD3)** (HTML/JS): Monitoring system dashboard design
+- **[Web Design](https://github.com/KixxFTW/WEB-DESIGN)** (HTML/CSS/Python): Signup page with a database script
+- **[Login Interface](https://github.com/KixxFTW/Login)** (HTML/CSS): Responsive login form
+- **[Flower Page](https://github.com/KixxFTW/Flower)** (HTML/CSS): Front-end layout design
 
-### 🔐 Login Interface (HTML/CSS)  
-A clean, responsive login form built with semantic HTML and modern CSS, serving as a foundation for secure user authentication.
-
-### 🌼 Flower Page (HTML/CSS)  
-An elegant and visually appealing front-end design project showcasing responsive layouts and UI principles.
+### Programming and Coursework
+- **[Library Management System](https://github.com/KixxFTW/Library-System-Management)** (C): Console-based book lending and return system
+- **[OOP in Python](https://github.com/KixxFTW/OBJECT-ORIENTED-PROGRAMMING-PYTHON)** (Python): Object-oriented programming exercises
+- **[Personal Projects](https://github.com/KixxFTW/Personal-Projects)** (Python): Collection including e-commerce, portfolio, chatbot and Discord bot work
 
 
 
