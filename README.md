@@ -10,7 +10,9 @@
 - **C / C++:** Systems programming, algorithms, performance optimization  
 - **C#:** Desktop applications, Unity game development  
 - **Python:** Automation, scripting, object-oriented design  
-- **React:** Modern front-end development with component-based architecture  
+- **Machine Learning:** scikit-learn, feature engineering, regression, classification, ML pipelines, cross-validation  
+- **Data Science:** pandas, time series analysis, exploratory data analysis  
+- **React / Next.js:** Modern front-end development with component-based architecture  
 - **HTML & CSS:** Responsive web design and UI/UX fundamentals  
 - **MySQL:** Relational database design, query optimization, data management  
 
@@ -35,23 +37,22 @@
 ## 🧪 Projects & Highlights
 
 ### Web and Mobile Apps
-- **[Mushroom Dashboard](https://github.com/KixxFTW/mushroom-dashboard)** (TypeScript): Mobile-first mushroom image dashboard with 1,000 iNaturalist images across 24 genera, built with Next.js as a PWA and Android app
+- **[Herbal PH](https://github.com/KixxFTW/mushroom-dashboard)** (TypeScript): Dashboard of Philippine medicinal plants with 1,000+ photos, as a PWA and Android app
 - **[Cube Lab](https://github.com/KixxFTW/Cube-Lab)** (TypeScript): Offline-first Rubik’s Cube solver and trainer using Next.js and Capacitor
-- **[Bantay-Cam](https://github.com/KixxFTW/Bantay-Cam)** (TypeScript): Security web app
-- **[SafeTrack](https://github.com/KixxFTW/SafeTrack)** (TypeScript): React app built with Google AI Studio and Gemini
-- **[Weather App](https://github.com/KixxFTW/Weather-app)** (TypeScript): Weather application built with Google AI Studio and Gemini
+- **[Bantay-Cam](https://github.com/KixxFTW/Bantay-Cam)** (TypeScript): AI-powered hazard and safety detection through security cameras, using Gemini
+- **[SafeTrack](https://github.com/KixxFTW/SafeTrack)** (TypeScript): AI surveillance app that detects hazards in low light using camera and sensor data
+- **[Weather App](https://github.com/KixxFTW/Weather-app)** (TypeScript): City weather app that uses the Gemini API
 - **[Chatbot](https://github.com/KixxFTW/Chatbot)** (Python/Flask): Web-based chatbot with an HTML, CSS and JavaScript interface
 
 ### Web Design
-- **[UCU Merchandise Hub](https://github.com/KixxFTW/UCU-Merchandise-Hub)** (HTML): University merchandise web platform
-- **[Software Design: UCU Merchandise Hub](https://github.com/KixxFTW/Software-Design-UCU-MERCHANDISE-HUB)** (Python): Software design course version of the merchandise hub
-- **[Machine Monitoring Dashboard](https://github.com/KixxFTW/SD3)** (HTML/JS): Monitoring system dashboard design
+- **[UCU Merchandise Hub](https://github.com/KixxFTW/UCU-Merchandise-Hub)** (HTML/Flask): Merchandise store with student dashboard, admin and payment system
+- **[Machine Monitoring Dashboard](https://github.com/KixxFTW/SD3)** (HTML/JavaScript): Client-server production machine monitoring app
 - **[Web Design](https://github.com/KixxFTW/WEB-DESIGN)** (HTML/CSS/Python): Signup page with a database script
-- **[Login Interface](https://github.com/KixxFTW/Login)** (HTML/CSS): Responsive login form
+- **[Login Interface](https://github.com/KixxFTW/Login)** (HTML/CSS): Responsive login and signup pages
 - **[Flower Page](https://github.com/KixxFTW/Flower)** (HTML/CSS): Front-end layout design
 
 ### Programming and Coursework
-- **[Library Management System](https://github.com/KixxFTW/Library-System-Management)** (C): Console-based book lending and return system
+- **[Library Management System](https://github.com/KixxFTW/Library-System-Management)** (C): Console-based library system for a data structures project
 - **[OOP in Python](https://github.com/KixxFTW/OBJECT-ORIENTED-PROGRAMMING-PYTHON)** (Python): Object-oriented programming exercises
 - **[Personal Projects](https://github.com/KixxFTW/Personal-Projects)** (Python): Collection including e-commerce, portfolio, chatbot and Discord bot work
 
